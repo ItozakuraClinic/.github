@@ -12,13 +12,13 @@
   <img alt="profile views" src="https://komarev.com/ghpvc/?username=ItozakuraClinic&amp;color=blue">
 </p>
 
-## Selected work
+## 🧰 Selected work
 
-- **eRxGen** — in-browser prescription (e-Rx) form generator: fill it in and export as an image — [erxg.vercel.app](https://erxg.vercel.app)
-- **DDICBot** — bilingual zh/en/ja drug–drug interaction lookup on Telegram — [ddicbot.vercel.app](https://ddicbot.vercel.app)
+- **eRxGen** — in-browser prescription (e-Rx) form generator: fill it in and export as an image — [erxg.vercel.app](https://erxg.vercel.app) · [repo](https://github.com/ItozakuraClinic/eRxGen)
+- **DDICBot** — bilingual zh/en/ja drug–drug interaction lookup on Telegram, built for 公益/应急现场 — [ddicbot.vercel.app](https://ddicbot.vercel.app) · [repo](https://github.com/ItozakuraClinic/DDICBot)
 - **chloralHydrateSurvivalGuide** — 水合氯醛减害手册, a chloral hydrate harm-reduction field guide — [repository](https://github.com/ItozakuraClinic/chloralHydrateSurvivalGuide)
 
-## Pinned
+## 📌 Pinned
 
 <p>
   <a href="https://github.com/ItozakuraClinic/eRxGen"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin?username=ItozakuraClinic&amp;repo=ItozakuraClinic%2FeRxGen&amp;show_owner=true&amp;description_lines_count=3&amp;theme=github_dark"><img alt="eRxGen repository card" src="https://github-stats-extended.vercel.app/api/pin?username=ItozakuraClinic&amp;repo=ItozakuraClinic%2FeRxGen&amp;show_owner=true&amp;description_lines_count=3&amp;theme=shadow_blue"></picture></a>
@@ -28,7 +28,7 @@
   <a href="https://github.com/ItozakuraClinic/fakeIdGen"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin?username=ItozakuraClinic&amp;repo=ItozakuraClinic%2FfakeIdGen&amp;show_owner=true&amp;description_lines_count=3&amp;theme=github_dark"><img alt="fakeIdGen repository card" src="https://github-stats-extended.vercel.app/api/pin?username=ItozakuraClinic&amp;repo=ItozakuraClinic%2FfakeIdGen&amp;show_owner=true&amp;description_lines_count=3&amp;theme=shadow_blue"></picture></a>
 </p>
 
-## Stack
+## 🛠 Stack
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuejs&logoColor=white)](https://vuejs.org)
@@ -38,3 +38,18 @@
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://core.telegram.org/bots)
+
+<p align="center">
+  <a href="https://github.com/artefaritaKuniklo"><img alt="maintained by artefaritaKuniklo" src="https://img.shields.io/badge/maintained%20by-artefaritaKuniklo-2b7489?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+</p>
+
+<details>
+<summary><b>About &amp; disclaimer</b></summary>
+
+Itozakura Clinic publishes clinical and harm-reduction tooling as open source.
+
+- **eRxGen** and **DDICBot** are live web services; the field guides are public documentation.
+- Bugs, requests, and corrections: open an issue on the relevant repository.
+- Nothing here is medical advice: every DDICBot reply already carries the not-a-medical-advice line and the applicable emergency numbers.
+
+</details>
